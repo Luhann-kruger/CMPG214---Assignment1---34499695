@@ -1,1 +1,2 @@
-# CMPG214---Assignment1---34499695
+Hello!
+I am Luhann Kruger, 
