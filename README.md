@@ -1,2 +1,3 @@
-Hello!
-I am Luhann Kruger, 
+Hi, I am Luhann Kruger from Bloemfontein, South Africa. I am an IT student who is passionate about technology and how things work, particularly software and automation and its possibility to improve and impact various parts of society, including business and our daily lives.”It is engineering without worrying about the laws of physics” ~ someone on the internet. I am a hard-working, focused and goal-oriented person who enjoys searching for new possibilities, ideas, and innovations.
+
+This assignment represents what I said about myself in my introduction in a visual way with an infographic and logomark. In the assignment I represent key attributes about myself under the “Who I am”, “What I care about”, “What I Work Towards”, “My Logomark” headings within less than 30 running words. I tried to use single words that conveys the entire message about a specific characteristic.
